@@ -31,5 +31,25 @@ for this example it will return 100 and less than elements
  return listItems.price <= 100;
 });
 
-
 ```
+output:
+
+filterItems==[
+  {
+    "name": "Bike",
+    "price": 100
+  },
+  {
+    "name": "Album",
+    "price": 10
+  },
+  {
+    "name": "Book",
+    "price": 5
+  },
+  {
+    "name": "Keyboard",
+    "price": 25
+  }
+]
+--------------------------------------------------------------------------------------------------------
