@@ -33,8 +33,9 @@ for this example it will return 100 and less than elements
 
 ```
 output:
-
-filterItems==[
+   
+```js
+[
   {
     "name": "Bike",
     "price": 100
@@ -52,4 +53,6 @@ filterItems==[
     "price": 25
   }
 ]
+
+```
 --------------------------------------------------------------------------------------------------------
